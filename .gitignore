@@ -11,3 +11,4 @@ coverage/
 *.js.html
 .mailmap
 Gemfile.lock
+config.bat
